@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>Mine hobbyer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style7.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="hobby.html">Hobby</a></li>
+      <li><a href="port.html">Port</a></li>
+    </ul>
+    <input type="text" placeholder="Search">
+  </nav>
+
+  <!-- Intro -->
+  <header class="intro">
+    <h1>Mine hobbyer</h1>
+    <p>Her er nogle af de hobbyer, jeg har arbejdet med gennem tiden.</p>
+  </header>
+
+  <!-- Grid layout -->
+  <main class="grid-layout">
+
+    <article class="card">
+      <h2>Akvarium</h2>
+      <p>
+        Jeg har haft akvarium siden jeg var 7–8 år. I dag har jeg et 350L
+        akvarium med diskofisk, pansermaller og sugemaller.
+      </p>
+      <img src="fisk_1628.png" alt="Akvarium med fisk">
+    </article>
+
+    <article class="card">
+      <h2>Modelfly og dioramaer</h2>
+      <p>
+        Jeg har altid haft interesse for at bygge modelfly, kampvogne
+        og små dioramaer.
+      </p>
+      <img src="Modelfly.jpeg" alt="Modelfly">
+    </article>
+
+    <article class="card">
+      <h2>RC-fly</h2>
+      <p>
+        Jeg læste om RC-fly i mange år, før jeg fik mit første fly
+        som voksen.
+      </p>
+      <img src="RCFLY.png" alt="RC-fly">
+    </article>
+
+    <article class="card">
+      <h2>Fodbold – Juventus</h2>
+      <p>
+        Jeg har fulgt Juventus siden Michael Laudrup spillede for klubben.
+      </p>
+      <img src="juventus.png" alt="Juventus logo">
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 – Hobby side</p>
+  </footer>
+
+</body>
+<script>
+    fetch('hobbyer.json')
+      .then(response => response.json())
+      .then(hobbyer => {
+        const container = document.querySelector('.grid-layout');
+
+        hobbyer.forEach(hobby => {
+          const card = document.createElement('article');
+          card.classList.add('card');
+
+          card.innerHTML = `
+            <h2>${hobby.navn}</h2>
+            <p>${hobby.beskrivelse}</p>
+            <img src="${hobby.billede}" alt="${hobby.navn}">
+          `;
+
+          container.appendChild(card);
+        });
+      });
+  </script>
+
+</body>
+</html>

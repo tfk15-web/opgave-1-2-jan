@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #2a1865;
+}
+
+/* Header */
+header {
+    background-color: #480bcb;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* Sections */
+section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    border-bottom: 2px solid #e09797;
+    padding-bottom: 10px;
+}
+
+/* Projects */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project h3 {
+    margin-top: 0;
+}
+
+/* Links */
+a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #412996;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  background-color: rgb(213, 190, 191);
+  padding: 0px;
+  margin: 0px;
+  text-align: center;
+}
+
+.navbar li {
+  float: left;
+}
+
+.navbar a {
+  color: rgb(217, 218, 230);
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+
+}
+
+.navbar a:hover {
+  background-color: rgb(94, 59, 219);
+}
+body {
+  background: linear-gradient(90deg, rgb(122, 120, 218) 0%, rgb(50, 122, 98) 50%, rgb(93, 4, 4)100%);
+
+  min-height: 100vh;
+}
